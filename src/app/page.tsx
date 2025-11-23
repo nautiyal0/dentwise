@@ -15,7 +15,7 @@ export default async function Home() {
   // the best way of syncing => webhooks
   await syncUser();
 
-  // redirect auth user to dashboard
+  // redirect auth user to dashboardA
   if (user) redirect("/dashboard");
 
   return (
